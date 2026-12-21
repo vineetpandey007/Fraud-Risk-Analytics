@@ -4,7 +4,7 @@ Where is card fraud concentrated across merchants, and which simple rules catch 
 
 **[View the interactive dashboard](https://public.tableau.com/views/MerchantCardFraudRisk/MerchantCardFraudRisk)**
 
-![Dashboard](Merchant Card Fraud Risk.png)
+![Dashboard](Merchant%20Card%20Fraud%20Risk.png)
 
 > All data in this project is **simulated**. The results do not describe real cardholders or merchants.
 
